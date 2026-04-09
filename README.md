@@ -26,16 +26,16 @@ Follow these steps precisely to ensure the application compiles and operates as 
 ### Step 1: Create the Virtual Environment
 After installing Python 3.11, open your terminal and create the dedicated environment:
 ```powershell
-py -3.11 -m venv red_trader
+py -3.11 -m venv paladin
 ```
 
 Step 2: Activate the Environment (Windows / VS Code)
-Navigate to the Paladin project directory. In Visual Studio Code, press Ctrl + ~ to open an integrated terminal. Expand the red_trader folder, navigate to Scripts, and execute the activation script:
+Navigate to the Paladin project directory. In Visual Studio Code, press Ctrl + ~ to open an integrated terminal. Expand the paladin folder, navigate to Scripts, and execute the activation script:
 
 ```powershell
-.\red_trader\Scripts\Activate.ps1
+.\paladin\Scripts\Activate.ps1
 ```
-Note: You should now see (red_trader) prefixed in your terminal prompt, indicating the environment is active.
+Note: You should now see (paladin) prefixed in your terminal prompt, indicating the environment is active.
 
 Step 3: Install Dependencies
 With the virtual environment active, install all required packages via the requirements file:
